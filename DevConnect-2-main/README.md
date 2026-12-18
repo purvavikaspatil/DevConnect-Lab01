@@ -103,19 +103,3 @@ INSERT INTO skills (name, category) VALUES ('Spring Boot', 'Framework');
 
 Use the generated `skill_id` values in `skillIds`.
 
-## Verification checklist
-- [ ] Start the application and confirm `/health` responds.
-- [ ] Create a developer; retrieve it by ID; list developers.
-- [ ] PUT a developer and verify all editable fields change.
-- [ ] PATCH one field and verify omitted fields remain unchanged.
-- [ ] Search developers with a matching and nonmatching skill.
-- [ ] Create a project; retrieve it by ID; list projects.
-- [ ] PUT and PATCH a project; verify omitted fields remain unchanged.
-- [ ] Search projects with a matching and nonmatching skill.
-- [ ] Retrieve projects for an existing developer; test an unknown developer ID.
-- [ ] Test unknown IDs and duplicate developer email/phone conflicts.
-- [ ] Restart the application and verify records remain in the database.
-- [ ] Inspect JSON responses for DTO-only fields and no recursive entity graphs.
-
-## Notes
-The project includes the requested endpoint and persistence implementation. Runtime/Postman verification must be performed in the target environment before submission. Add the exported Postman collection or completed request checklist to the repository after testing.
